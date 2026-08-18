@@ -1,0 +1,10 @@
+{
+  "name": "Map & Location Explorer",
+  "description": "A modern, responsive map application to explore locations by coordinates, search addresses, measure distances, and share map links.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
